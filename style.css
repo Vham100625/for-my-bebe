@@ -1,0 +1,207 @@
+/* =====================================
+   FOR MY BEBE ❤️
+   Romantic Theme
+===================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Dancing+Script:wght@700&display=swap');
+
+/* Background */
+.stApp {
+    background: linear-gradient(
+        135deg,
+        #fff0f5 0%,
+        #ffe4ec 25%,
+        #ffd6e7 50%,
+        #ffeaf2 100%
+    );
+}
+
+/* Main content */
+.main {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Main title */
+h1 {
+    text-align: center;
+    font-family: 'Dancing Script', cursive !important;
+    font-size: 4rem !important;
+    color: #e91e63 !important;
+    margin-bottom: 0.5rem;
+    text-shadow: 2px 2px 10px rgba(233, 30, 99, 0.15);
+}
+
+/* Section titles */
+h2 {
+    color: #d81b60 !important;
+    font-weight: 700 !important;
+    margin-top: 2rem !important;
+    margin-bottom: 1rem !important;
+}
+
+/* Smaller headings */
+h3 {
+    color: #ec407a !important;
+}
+
+/* Paragraph text */
+p {
+    font-size: 1.05rem;
+    line-height: 1.8;
+}
+
+/* Glass cards */
+.love-card {
+    background: rgba(255,255,255,0.8);
+    backdrop-filter: blur(10px);
+
+    border-radius: 20px;
+
+    padding: 20px;
+
+    margin-top: 12px;
+    margin-bottom: 12px;
+
+    border: 1px solid rgba(255,255,255,0.4);
+
+    box-shadow:
+        0 10px 25px rgba(255, 105, 180, 0.12);
+
+    transition: all 0.3s ease;
+}
+
+.love-card:hover {
+    transform: translateY(-5px);
+    box-shadow:
+        0 20px 40px rgba(255, 105, 180, 0.22);
+}
+
+/* Timeline blocks */
+.timeline-card {
+    background: white;
+    border-left: 5px solid #ff4081;
+
+    padding: 15px;
+    margin: 12px 0;
+
+    border-radius: 12px;
+
+    box-shadow:
+        0 5px 20px rgba(0,0,0,0.08);
+}
+
+/* Photo gallery */
+img {
+    border-radius: 20px !important;
+
+    box-shadow:
+        0 10px 30px rgba(0,0,0,0.15);
+
+    transition: all 0.3s ease;
+}
+
+img:hover {
+    transform: scale(1.03);
+}
+
+/* Expanders */
+.streamlit-expanderHeader {
+    font-weight: 600;
+    color: #d81b60;
+}
+
+/* Buttons */
+.stButton > button {
+    width: 100%;
+
+    background: linear-gradient(
+        135deg,
+        #ff5c8a,
+        #ff2e63
+    );
+
+    color: white;
+
+    border: none;
+
+    border-radius: 30px;
+
+    padding: 0.8rem 1rem;
+
+    font-size: 1rem;
+
+    font-weight: 600;
+
+    transition: all 0.3s ease;
+
+    box-shadow:
+        0 8px 20px rgba(255, 46, 99, 0.3);
+}
+
+.stButton > button:hover {
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 12px 25px rgba(255, 46, 99, 0.4);
+}
+
+/* Horizontal divider */
+hr {
+    border: none;
+    height: 2px;
+
+    background: linear-gradient(
+        to right,
+        transparent,
+        #ff80ab,
+        transparent
+    );
+
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+/* Love quote section */
+.quote-box {
+    text-align: center;
+
+    font-size: 1.3rem;
+
+    font-style: italic;
+
+    color: #c2185b;
+
+    padding: 20px;
+
+    margin: 20px 0;
+}
+
+/* Final letter */
+.final-letter {
+    background: rgba(255,255,255,0.9);
+
+    border-radius: 25px;
+
+    padding: 30px;
+
+    box-shadow:
+        0 10px 30px rgba(255,105,180,0.15);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #ffe6ee;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #ff80ab;
+    border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #ff4081;
+}
